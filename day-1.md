@@ -2,8 +2,6 @@
 
 ## Morning Planning
 
-![image](https://m.media-amazon.com/images/I/51KM9qArooL.jpg)
-
 - [ ] Check out the [github blog](https://github.blog/) for topic ideas.
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convert my first blog post into an actual webpage.
